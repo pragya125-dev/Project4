@@ -1,0 +1,145 @@
+.service-container{
+    display:flex;
+    flex-direction: column;
+    min-height:100vh;
+    width:100%;
+    padding: 0 5%;
+    padding-top: 120px;
+}
+
+/* Heading */
+.service{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    font-size:30px;
+    font-family: cursive;
+}
+
+.text{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+/* GRID RESPONSIVE */
+.card-section{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap:20px;
+    padding-top:50px;
+}
+
+/* Card */
+.cards{
+    display:flex;
+    flex-direction: column;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    background: white;
+}
+
+/* Top images */
+.top1,
+.top2,
+.top3{
+    height:180px;
+    width:100%;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items:flex-end;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding-bottom: 10px;
+}
+
+.top1{
+    background-image:url(../../assets/images2/yoga.png);
+}
+.top2{
+    background-image:url(../../assets/images2/seafood.jpg);
+}
+.top3{
+    background-image:url(../../assets/images2/goldensand.png);
+}
+
+/* Card content */
+.cards h3 {
+  margin: 15px;
+}
+
+.cards p {
+  margin: 0 15px 15px;
+  color:black;
+  font-size: 14px;
+}
+
+/* Bottom buttons */
+.bottom{
+    display: flex;
+    justify-content: space-around;
+    margin: 15px;
+}
+
+button {
+  background: navy;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: darkblue;
+}
+.phone {
+  text-align: center;
+  font-weight: bold;
+  color: green;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .phone {
+    font-size: 14px;
+  }
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .service{
+    font-size: 24px;
+  }
+
+  .text{
+    font-size: 14px;
+    padding: 0 10px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .service{
+    font-size: 20px;
+  }
+
+  .card-section{
+    padding-top:20px;
+  }
+
+  .bottom{
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  button{
+    width: 100%;
+  }
+}

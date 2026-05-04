@@ -1,0 +1,202 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+    /* background-color: wheat; */
+
+}
+
+/* ================= HEADER ================= */
+
+/* Floating Header Container */
+.main-header {
+  display: flex;
+  flex-direction: column;
+
+
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 95%;
+  background-color:lightblue;
+
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+
+  z-index: 9999;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+/* Hover effect */
+.main-header:hover {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Top Contact Bar */
+.header-no {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 6px 20px;
+/* 
+  background-color: white; */
+  color:orange;
+  font-size: 14px;
+}
+
+/* Icon */
+.header-no .icon {
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* Phone Text */
+.header-no h2 {
+  margin-right: 10px;
+  font-size: 14px;
+}
+
+/* Main Navbar */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 10px 20px;
+}
+
+/* Title */
+.inner11 h1 {
+  color:navy;
+  font-size: 24px;
+}
+
+/* Desktop Menu */
+.inner1 {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+.inner1 a {
+  text-decoration: none;
+}
+
+/* Nav Text */
+.inner1 p,
+.inner1 h6 {
+  color: navy;
+  font-size: 16px;
+  cursor: pointer;
+  position: relative;
+}
+
+/* Underline hover animation */
+.inner1 p::after,
+.inner1 h6::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: navy;
+  transition: 0.3s;
+}
+
+.inner1 p:hover::after,
+.inner1 h6:hover::after {
+  width: 100%;
+}
+
+/* Hamburger */
+.bar {
+  display: none;
+}
+
+.menu-icon {
+  font-size: 26px;
+  cursor: pointer;
+  color: navy;
+}
+
+/* Mobile Menu */
+.nav-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  width: 200px;
+  background: white;
+
+  display: none;
+  flex-direction: column;
+  padding: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.nav-menu.open {
+  display: flex;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: navy;
+  padding: 10px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet & Mobile */
+@media (max-width: 768px) {
+
+  /* Hide desktop menu */
+  .inner1 {
+    display: none;
+  }
+
+  /* Show hamburger */
+  .bar {
+    display: block;
+  }
+
+  .header {
+    padding: 10px 15px;
+  }
+
+  .inner11 h1 {
+    font-size: 20px;
+  }
+
+  .header-no {
+    padding: 6px 15px;
+    font-size: 13px;
+  }
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+  .inner11 h1 {
+    font-size: 18px;
+  }
+
+  .menu-icon {
+    font-size: 24px;
+  }
+
+  .nav-menu a {
+    font-size: 14px;
+  }
+}
+
+/* ================= PAGE SPACING ================= */
+
+/* Prevent content going under header */
+body {
+  padding-top: 120px;
+}

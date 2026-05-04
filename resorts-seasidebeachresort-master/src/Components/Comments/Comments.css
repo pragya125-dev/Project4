@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+* {
+  font-family: "Heebo", sans-serif;
+  box-sizing: border-box;
+}
+
+.about10 {
+  padding: 48px 20px;
+  background-color: #f5faff;
+}
+
+.text {
+  text-align: center;
+}
+
+.text h6 {
+  color: orange;
+  font-family: 'Pacifico', cursive;
+  font-size: 20px;
+  margin-bottom: 0;
+}
+
+.text h4 {
+  font-weight: 800;
+  font-size: 32px;
+  color: #111;
+  font-family: "Nunito", sans-serif;
+  margin-top: 10px;
+}
+
+/* OUTER wrapper to center scroll area */
+.scroll-wrapper-outer {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 30px;
+  width: 100%;
+}
+
+/* Scrollable container */
+.scroll-wrapper {
+  max-width: 1140px;
+  width: 100%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.scroll-wrapper::-webkit-scrollbar {
+  display: none;
+}
+
+/* Cards container */
+.scroll-track {
+  display: flex;
+  gap: 4px;
+  padding-bottom: 10px;
+}
+
+/* Individual Card */
+.comment-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  min-width: 320px;
+  max-width: 380px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.comment-card:hover {
+  transform: translateY(-5px);
+}
+
+.quote-icon {
+  width: 28px;
+  height: 28px;
+  margin-bottom: 10px;
+}
+
+.comment-text {
+  color: #555;
+  font-size: 16px;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.profile img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  margin-right: 10px;
+  object-fit: cover;
+}
+
+.profile h4 {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* ========= Responsive Breakpoints ========= */
+@media (max-width: 1024px) {
+  .text h4 {
+    font-size: 28px;
+  }
+
+  .comment-card {
+    min-width: 300px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .scroll-track {
+    gap: 12px;
+  }
+
+  .comment-card {
+    min-width: 280px;
+    margin: 0 auto;
+  }
+
+  .text h6 {
+    font-size: 18px;
+  }
+
+  .text h4 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .comment-text {
+    font-size: 14px;
+  }
+
+  .profile h4 {
+    font-size: 14px;
+  }
+
+  .profile img {
+    width: 40px;
+    height: 40px;
+  }
+}
