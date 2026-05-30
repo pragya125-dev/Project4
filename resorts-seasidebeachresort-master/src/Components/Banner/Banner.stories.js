@@ -1,23 +1,17 @@
-
-import { fn } from "@storybook/test";
-import Banner from "./Banner";
-
-
+import { MemoryRouter } from 'react-router-dom'
+import Banner from './Banner'
 
 export default {
   component: Banner,
   title: 'Banner',
   tags: ['autodocs'],
-  //👇 Our exports that end in "Data" are not stories.
-  
-};
+  decorators: [
+    (Story) => (
+      <MemoryRouter>
+        <Story />
+      </MemoryRouter>
+    ),
+  ],
+}
 
-export const Default = {
-  args: {
-    task: {
-      id: '1',
-      title: 'Test Task',
-      state: 'TASK_INBOX',
-    },
-  },
-};
+export const Default = {}

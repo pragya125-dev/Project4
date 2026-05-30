@@ -37,38 +37,30 @@ const Footer = () => {
       <div className="footers1">
         <div className="footer1">
           <h2>Pages ━━</h2>
-          <Link to ={"/"}><p><FaAngleRight className="arrow"/>
-          Home</p></Link>
-          <Link to ={"/about"}><p><FaAngleRight className="arrow"/>
-          About Us</p></Link>
-          <Link to ={"/contact"}><p><FaAngleRight className="arrow"/>
-          Contact Us</p></Link>
-          <Link to ={"/rooms"}><p><FaAngleRight className="arrow"/>
-          Rooms</p></Link>
-          <p><FaAngleRight className="arrow"/>
-          Privacy Policy</p>
+          <Link to={'/'}><p><FaAngleRight className="arrow" /> Home</p></Link>
+          <Link to={'/about'}><p><FaAngleRight className="arrow" /> About</p></Link>
+          <Link to={'/contact'}><p><FaAngleRight className="arrow" /> Contact</p></Link>
+          <Link to={'/rooms'}><p><FaAngleRight className="arrow" /> Rooms</p></Link>
+          <p><FaAngleRight className="arrow" /> Privacy Policy</p>
         </div>
 
         <div className="footer2">
           <h2>Contact ━━</h2>
           <h1>
             <MdLocationOn className="locationIcon" />
-             Main Beach Road, Gokarna, Karnataka 581326
+            Beach Resort Template
           </h1>
           <p>
             <IoCall className="callIcon" />
-            <a href="tel:+8055781232">+91 8055781232</a>
-            {/* Add WhatsApp link for direct chat */}
-            <span onClick={handleWhatsAppClick} style={{ cursor: "pointer", color: "green" }}>
-             
-            </span>
+            <a href="tel:+10000000000">+1 000 000 0000</a>
           </p>
         </div>
 
         <div className="footer3">
-          <h2>Entry - Exit ━━</h2>
-          <h1>Check In - Check Out</h1>
-          <p>11:00 AM - 10:00 PM</p>
+          <h2>Info ━━</h2>
+          <h1>Template Hours</h1>
+          <p>Check in: 12:00 PM</p>
+          <p>Check out: 11:00 AM</p>
         </div>
       </div>
 
